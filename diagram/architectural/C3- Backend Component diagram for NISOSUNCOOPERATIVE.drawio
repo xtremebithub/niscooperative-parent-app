@@ -1,0 +1,128 @@
+<mxfile host="drawio-plugin" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" modified="2026-06-12T23:10:17.650Z" etag="wcDZhIxNRqYOvMhLn81X" version="22.1.22" type="embed">
+  <diagram name="Page-1" id="lfd6ETB8fGoM6IEsqk-M">
+    <mxGraphModel dx="779" dy="360" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="430" y="130" width="857" height="541" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-6" value="&lt;div&gt;&lt;font style=&quot;&quot;&gt;&lt;b&gt;All External Systems&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Software system)&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#808080;rounded=1;" parent="2" vertex="1">
+          <mxGeometry x="727" y="400" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-20" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;C3- Backend Component diagram for&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;b&gt;NISOSUNCOOPERATIVE&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="2" vertex="1">
+          <mxGeometry x="47" y="510" width="450" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-22" value="" style="group;fillColor=default;fontStyle=4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;container=0;" parent="2" connectable="0" vertex="1">
+          <mxGeometry x="7" y="380" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-23" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;dashed=1;" parent="2" vertex="1">
+          <mxGeometry x="47" width="640" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-54" value="&lt;b&gt;Parent App&lt;br&gt;&lt;/b&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Contains default pom for all services)&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0066CC;" parent="2" vertex="1">
+          <mxGeometry x="307" y="10" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-67" value="Depends on" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="2" source="9rz3YdGeNMb_n89c8_Er-55" target="9rz3YdGeNMb_n89c8_Er-54" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-55" value="&lt;font style=&quot;&quot;&gt;&lt;b&gt;App Starter&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Contains service starter configurations)&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0066CC;strokeColor=default;" parent="2" vertex="1">
+          <mxGeometry x="307" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-56" value="&lt;b&gt;Member Service&lt;br&gt;&lt;/b&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;API for member interactions&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99CCFF;" parent="2" vertex="1">
+          <mxGeometry x="83" y="227" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-61" value="&lt;font style=&quot;&quot;&gt;&lt;b&gt;Admin Service&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;API for admin user interactions&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99CCFF;" parent="2" vertex="1">
+          <mxGeometry x="540" y="227" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="2" source="9rz3YdGeNMb_n89c8_Er-62" target="9rz3YdGeNMb_n89c8_Er-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-62" value="&lt;font style=&quot;&quot;&gt;&lt;b&gt;Scheduler Library&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Contains default pom for all services)&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0066CC;" parent="2" vertex="1">
+          <mxGeometry x="83" y="350" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="2" source="9rz3YdGeNMb_n89c8_Er-63" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="450" />
+            </Array>
+            <mxPoint x="727" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-86" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Access to&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;all external&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;systems&lt;/font&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="9rz3YdGeNMb_n89c8_Er-85" connectable="0" vertex="1">
+          <mxGeometry x="-0.0701" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="2" source="9rz3YdGeNMb_n89c8_Er-63" target="9rz3YdGeNMb_n89c8_Er-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-63" value="&lt;font style=&quot;&quot;&gt;&lt;b&gt;Provider Library&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Contains default pom for all services)&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0066CC;" parent="2" vertex="1">
+          <mxGeometry x="540" y="350" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-79" value="DB" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#99CCFF;" parent="2" vertex="1">
+          <mxGeometry x="120" y="60" width="50" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-80" value="DB" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#99CCFF;" parent="2" vertex="1">
+          <mxGeometry x="570" y="60" width="50" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-82" value="&lt;div&gt;&lt;font style=&quot;&quot;&gt;&lt;b&gt;All External Systems&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Software system)&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#808080;rounded=1;" parent="2" vertex="1">
+          <mxGeometry x="737" y="410" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-83" value="&lt;div&gt;&lt;font style=&quot;&quot;&gt;&lt;b&gt;All External Systems&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Software system)&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#808080;rounded=1;" parent="2" vertex="1">
+          <mxGeometry x="747" y="420" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-84" value="&lt;div&gt;&lt;font style=&quot;&quot;&gt;&lt;b&gt;All External Systems&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Software system)&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#808080;rounded=1;" parent="2" vertex="1">
+          <mxGeometry x="757" y="430" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="2" source="9rz3YdGeNMb_n89c8_Er-56" target="9rz3YdGeNMb_n89c8_Er-79" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-104" value="&lt;span style=&quot;font-size: 9px;&quot;&gt;DB access&lt;/span&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="9rz3YdGeNMb_n89c8_Er-103" connectable="0" vertex="1">
+          <mxGeometry x="-0.3846" y="-3" relative="1" as="geometry">
+            <mxPoint x="-3" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=45;entryPerimeter=0;" parent="2" source="9rz3YdGeNMb_n89c8_Er-61" target="9rz3YdGeNMb_n89c8_Er-80" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9rz3YdGeNMb_n89c8_Er-106" value="&lt;span style=&quot;font-size: 9px;&quot;&gt;DB access&lt;/span&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="9rz3YdGeNMb_n89c8_Er-105" connectable="0" vertex="1">
+          <mxGeometry x="-0.3939" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="2" source="3" target="9rz3YdGeNMb_n89c8_Er-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="2" source="3" target="9rz3YdGeNMb_n89c8_Er-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="2" source="3" target="9rz3YdGeNMb_n89c8_Er-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;font style=&quot;&quot;&gt;&lt;b&gt;Shared Library&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Contains default pom for all services)&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0066CC;" vertex="1" parent="2">
+          <mxGeometry x="305.5" y="227" width="123" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="2" source="9rz3YdGeNMb_n89c8_Er-63" target="9rz3YdGeNMb_n89c8_Er-56">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="380" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="370" y="380" />
+              <mxPoint x="370" y="330" />
+              <mxPoint x="260" y="330" />
+              <mxPoint x="260" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="2" source="9rz3YdGeNMb_n89c8_Er-62" target="9rz3YdGeNMb_n89c8_Er-61">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="303" y="380" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="510" y="380" />
+              <mxPoint x="510" y="257" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
